@@ -1,0 +1,9 @@
+{
+  "id": "pdf-embed-export",
+  "name": "PDF Embed Export",
+  "version": "0.1.0",
+  "minAppVersion": "1.15.1",
+  "description": "Expand embedded PDF pages into images during native PDF export, without changing your notes.",
+  "author": "Yifei",
+  "isDesktopOnly": true
+}
